@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+*.png
+*.dot
+.venv/
+venv/
+.idea/
+.vscode/
